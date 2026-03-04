@@ -1,0 +1,1 @@
+window.onload=()=>{document.getElementById('view').innerHTML="<div class='card'><h2>Login Coming Soon</h2></div>";}
